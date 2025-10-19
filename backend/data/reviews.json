@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1760856909456,
+    "restaurantId": 1,
+    "userName": "สมชาย ใจดี",
+    "rating": 5,
+    "comment": "อร่อยมากครับ บรรยากาศดี พนักงานบริการดีเยี่ยม แนะนำเลยครับ",
+    "visitDate": "2025-10-19",
+    "createdAt": "2025-10-19T06:55:09.456Z"
+  },
+  {
+    "id": 1760858862634,
+    "restaurantId": 1,
+    "userName": "ผู้ทดสอบ",
+    "rating": 5,
+    "comment": "ทดสอบระบบ อร่อยมากครับ",
+    "visitDate": "2025-10-19",
+    "createdAt": "2025-10-19T07:27:42.634Z"
+  },
+  {
+    "id": 1760859717284,
+    "restaurantId": 6,
+    "userName": "blah blah blah",
+    "rating": 5,
+    "comment": "อร่อยมากๆ แนะนำเลย",
+    "visitDate": "2025-10-19",
+    "createdAt": "2025-10-19T07:41:57.284Z"
+  }
+]
