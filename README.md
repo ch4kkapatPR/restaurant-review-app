@@ -31,19 +31,19 @@
 ## ⚙️ Installation & Setup
 
 ### 🖥️ Backend
-\`\`\`bash
+```bash
 cd backend
 npm install
 cp .env.example .env
 npm run dev
-\`\`\`
+```
 
 ### 🖥️ Frontend
-\`\`\`bash
+```bash
 cd frontend
 npm install
 npm run dev
-\`\`\`
+```
 
 ## API Endpoints
 - GET `/api/restaurants` - ดึงรายการร้านทั้งหมด
@@ -65,3 +65,4 @@ npm run dev
 - นายจักรภัทร พรมทา
 - 67543210013-8
 - chakkapatpr@gmail.com
+
